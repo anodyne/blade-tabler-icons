@@ -1,6 +1,6 @@
 The MIT License (MIT)
 
-Copyright (c) Ryan Chandler <info@ryangjchandler.co.uk>
+Copyright (c) Anodyne Productions <anodynehq@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
